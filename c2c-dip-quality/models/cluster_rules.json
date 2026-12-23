@@ -1,0 +1,183 @@
+{
+  "total_dataset_size": 2500,
+  "k_clusters": 5,
+  "silhouette_score": 0.328,
+  "feature_names": [
+    "specular_ratio",
+    "micro_texture",
+    "edge_density",
+    "dark_ratio",
+    "warmth_b",
+    "chromaticity"
+  ],
+  "scaler_mean": [
+    0.52110224609375,
+    4.736798997586965,
+    0.049928550889756944,
+    0.12877235243055557,
+    1.9224727600097655,
+    6.44342335896492
+  ],
+  "scaler_scale": [
+    0.2650382225739639,
+    3.2781597782265393,
+    0.04747097382661007,
+    0.13936064501645098,
+    5.4800538277104955,
+    6.489935074210065
+  ],
+  "cluster_centers": [
+    [
+      0.7104161753406439,
+      -0.8219444883687367,
+      -0.7876075578635274,
+      -0.43900068016040444,
+      -0.17700392036147636,
+      -0.36271643097663503
+    ],
+    [
+      -0.10356956076080798,
+      0.6101509676998169,
+      0.5491011720878846,
+      -0.07268106520863311,
+      -0.26950192771952197,
+      -0.29305343693232816
+    ],
+    [
+      -1.234649403100979,
+      1.8709134935820624,
+      2.069054618222855,
+      0.4893789268360801,
+      0.6264343518163775,
+      0.7279908112828661
+    ],
+    [
+      -1.0153544314990774,
+      -0.10627219497046438,
+      -0.1435415689653418,
+      -0.20834487479566907,
+      1.64840614424779,
+      1.8100111288626486
+    ],
+    [
+      -1.2231146682584797,
+      0.6614333479236961,
+      0.48737546413385113,
+      2.3402406882961078,
+      -0.5148524456178506,
+      0.31430482823724726
+    ]
+  ],
+  "rules": {
+    "0": {
+      "total_images_in_cluster": 1169,
+      "physical_profile_means": {
+        "specular_ratio": 0.7094,
+        "micro_texture": 2.0423,
+        "edge_density": 0.0125,
+        "dark_ratio": 0.0676,
+        "warmth_b": 0.9525,
+        "chromaticity": 4.0894
+      },
+      "best_params": {
+        "wb_alpha": 1.0,
+        "gamma_target": 122,
+        "bilateral_d": 5,
+        "clahe_clip": 1.2,
+        "unsharp_k": 0.3
+      },
+      "baseline_psnr": 20.46,
+      "enhanced_psnr": 22.62,
+      "baseline_ssim": 0.9345,
+      "enhanced_ssim": 0.9452
+    },
+    "1": {
+      "total_images_in_cluster": 675,
+      "physical_profile_means": {
+        "specular_ratio": 0.4937,
+        "micro_texture": 6.737,
+        "edge_density": 0.076,
+        "dark_ratio": 0.1186,
+        "warmth_b": 0.4456,
+        "chromaticity": 4.5415
+      },
+      "best_params": {
+        "wb_alpha": 1.0,
+        "gamma_target": 122,
+        "bilateral_d": 5,
+        "clahe_clip": 1.2,
+        "unsharp_k": 0.3
+      },
+      "baseline_psnr": 19.48,
+      "enhanced_psnr": 21.54,
+      "baseline_ssim": 0.9015,
+      "enhanced_ssim": 0.9107
+    },
+    "2": {
+      "total_images_in_cluster": 231,
+      "physical_profile_means": {
+        "specular_ratio": 0.1939,
+        "micro_texture": 10.87,
+        "edge_density": 0.1481,
+        "dark_ratio": 0.197,
+        "warmth_b": 5.3554,
+        "chromaticity": 11.168
+      },
+      "best_params": {
+        "wb_alpha": 0.7,
+        "gamma_target": 138,
+        "bilateral_d": 5,
+        "clahe_clip": 1.2,
+        "unsharp_k": 0.3
+      },
+      "baseline_psnr": 17.99,
+      "enhanced_psnr": 22.93,
+      "baseline_ssim": 0.8323,
+      "enhanced_ssim": 0.8955
+    },
+    "3": {
+      "total_images_in_cluster": 214,
+      "physical_profile_means": {
+        "specular_ratio": 0.252,
+        "micro_texture": 4.3884,
+        "edge_density": 0.0431,
+        "dark_ratio": 0.0997,
+        "warmth_b": 10.9558,
+        "chromaticity": 18.1903
+      },
+      "best_params": {
+        "wb_alpha": 0.7,
+        "gamma_target": 138,
+        "bilateral_d": 5,
+        "clahe_clip": 1.2,
+        "unsharp_k": 0.3
+      },
+      "baseline_psnr": 17.93,
+      "enhanced_psnr": 19.92,
+      "baseline_ssim": 0.8791,
+      "enhanced_ssim": 0.8951
+    },
+    "4": {
+      "total_images_in_cluster": 211,
+      "physical_profile_means": {
+        "specular_ratio": 0.1969,
+        "micro_texture": 6.9051,
+        "edge_density": 0.0731,
+        "dark_ratio": 0.4549,
+        "warmth_b": -0.8989,
+        "chromaticity": 8.4832
+      },
+      "best_params": {
+        "wb_alpha": 1.0,
+        "gamma_target": 138,
+        "bilateral_d": 5,
+        "clahe_clip": 1.2,
+        "unsharp_k": 0.3
+      },
+      "baseline_psnr": 19.66,
+      "enhanced_psnr": 25.9,
+      "baseline_ssim": 0.7416,
+      "enhanced_ssim": 0.8747
+    }
+  }
+}

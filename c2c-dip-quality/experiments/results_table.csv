@@ -1,0 +1,9 @@
+﻿image_name,gate_status,applied_steps,input_quality_score,output_quality_score,degraded_psnr_db,enhanced_psnr_db,degraded_ssim,enhanced_ssim,entropy_in,entropy_out,laplacian_in,laplacian_out,laplacian_gain_pct,processing_time_ms
+01_running_sneaker,NEEDS_ENHANCEMENT,3,87.03,95.83,11.44,16.55,0.7384,0.8284,5.3689,6.3961,674.5,939.3,39.3,369.94
+02_chronograph_watch,NEEDS_ENHANCEMENT,3,82.75,97.5,11.73,18.35,0.7203,0.8637,5.3937,6.8066,753.09,941.23,25.0,210.33
+03_espresso_machine,NEEDS_ENHANCEMENT,3,84.55,98.52,11.73,17.3,0.731,0.854,5.6163,6.9062,817.1,995.69,21.9,181.61
+04_ceramic_mug_set,NEEDS_ENHANCEMENT,3,82.25,95.35,11.54,15.71,0.7805,0.8476,5.2677,6.3869,765.36,948.71,24.0,195.86
+05_canvas_backpack,NEEDS_ENHANCEMENT,3,81.02,95.74,11.56,18.48,0.7279,0.8672,5.3151,6.7075,685.94,792.15,15.5,185.2
+06_studio_headphones,NEEDS_ENHANCEMENT,3,81.84,95.13,11.49,18.04,0.7554,0.8726,5.2177,6.6747,615.65,837.28,36.0,203.79
+07_denim_jacket,NEEDS_ENHANCEMENT,3,84.23,96.13,11.35,18.47,0.6563,0.7782,4.7407,6.5222,601.75,702.45,16.7,250.1
+08_vintage_camera,NEEDS_ENHANCEMENT,3,83.3,99.25,11.91,18.36,0.6954,0.8373,5.3464,6.7758,675.44,780.48,15.6,202.32

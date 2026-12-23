@@ -1,0 +1,6 @@
+Küme,Görsel Sayısı,Kazanan Parametreler,PSNR (Bozuk->İyi),SSIM (Bozuk->İyi)
+Cluster 0,1169,"{'wb_alpha': 1.0, 'gamma_target': 122, 'bilateral_d': 5, 'clahe_clip': 1.2, 'unsharp_k': 0.3}",20.46 -> 22.62 dB,0.9345 -> 0.9452
+Cluster 1,675,"{'wb_alpha': 1.0, 'gamma_target': 122, 'bilateral_d': 5, 'clahe_clip': 1.2, 'unsharp_k': 0.3}",19.48 -> 21.54 dB,0.9015 -> 0.9107
+Cluster 2,231,"{'wb_alpha': 0.7, 'gamma_target': 138, 'bilateral_d': 5, 'clahe_clip': 1.2, 'unsharp_k': 0.3}",17.99 -> 22.93 dB,0.8323 -> 0.8955
+Cluster 3,214,"{'wb_alpha': 0.7, 'gamma_target': 138, 'bilateral_d': 5, 'clahe_clip': 1.2, 'unsharp_k': 0.3}",17.93 -> 19.92 dB,0.8791 -> 0.8951
+Cluster 4,211,"{'wb_alpha': 1.0, 'gamma_target': 138, 'bilateral_d': 5, 'clahe_clip': 1.2, 'unsharp_k': 0.3}",19.66 -> 25.90 dB,0.7416 -> 0.8747
